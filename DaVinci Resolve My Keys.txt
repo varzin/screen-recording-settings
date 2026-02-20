@@ -1,0 +1,591 @@
+viewReferenceWipeInvert := Alt+W
+editRippleCut := Ctrl+Shift+X
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Activate{ index = 8 } := Alt+8
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Store{ index = 5 } := Ctrl+Alt+5
+controlScannerPerfStepForward := Ctrl+L
+nodesAddPCW := Alt+B
+fairlightToggleGroup6Status := Ctrl+Num+6
+editInsertOverwriteActionInsert := F9
+markKeyframeTimelineModeCycle := 
+FairlightTimeline.controlFirstFrame := 
+fileProjectManager := Shift+1
+markAudioOut := Ctrl+Alt+O
+controlClipPrev := Up
+sessionPrinterLightsRedQuarterPlus := Ctrl+Num+7
+editMediaStereoModeToRight := Alt+Shift+.
+clipAudioDecreaseAudioLevel3dB := Alt+Shift+-
+controlJumpLeft := Ctrl+Alt+Left
+viewStillsStillGrab := Ctrl+Alt+G
+FusionWidget.fuHotkey_FuFrame_Tool_ViewOn{ index = 9 } := 9 | Num+9
+editRedo := Ctrl+Shift+Z
+FusionWidget.fuHotkey_SplineEditorView_Time_Goto_Key_Prev := Alt+[
+FusionWidget.fuHotkey_GLView_Viewer_Buffer{ index = 1 } := .
+fairlightToggleGroup4Status := Ctrl+Num+4
+viewSafeAreaToggle := 
+editMediaStereoModeToLeft := Alt+Shift+,
+FairlightTimeline.viewTrackWaveformResetZoomAllTracks := Ctrl+Alt+R
+sessionPrinterLightsMasterQuarterMinus := Ctrl+Num+Enter
+FusionWidget.fuHotkey_FuFrame_Comp_Redo := Ctrl+Y | Ctrl+Shift+Z
+editVideoMoveTrackDestinationUp := Ctrl+Shift+Up
+markMarkerAddAndModify := Ctrl+M
+viewReferenceReposition := Alt+Shift+R
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Activate{ index = 7 } := Alt+7
+markFlagAdd := G
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Store{ index = 4 } := Ctrl+Alt+4
+trimSelectVideoEditPoint := Alt+E
+editAutoSelectToggleVideoAll := Alt+F9
+sessionTrackOneFrameForward := Alt+Right
+trimToggleSlideMode := S
+clipChangeClipSpeed := R
+controlTimelineStart := Home
+viewZoomSubZoomToFit := Shift+Z
+gangSourceTimelinePlayheads := Alt+Shift+Q
+editTrackDestinationSelectionTargetV2 := Alt+2
+editTrackDestinationSelectionTargetV3 := Alt+3
+editTrackDestinationSelectionTargetV4 := Alt+4
+editTrackDestinationSelectionTargetV5 := Alt+5
+editTrackDestinationSelectionTargetV6 := Alt+6
+editTrackDestinationSelectionTargetV7 := Alt+7
+controlFastForward := Shift+L
+editTrackDestinationSelectionTargetV8 := Alt+8
+viewTimelineModeSource := 
+trimFadeOutToPlayhead := Alt+Shift+G
+controlTimelineEnd := End
+fairlightCreateGroup := Ctrl+G
+FusionWidget.fuHotkey_FuFrame_Comp_Abort := Esc
+editTrim := T
+sessionPrinterLightsBlueMinus := Num+6
+sessionPrinterLightsCyanMinus := Num+-
+editSelectClipsSelectTrackBefore := Ctrl+Y
+FusionWidget.fuHotkey_GL3DViewer_Viewer_3D_CentreSelected := D
+editPasteValue := Alt+Shift+V
+clipRetimeControls := Ctrl+R
+workspaceLightboxView := Ctrl+Shift+F
+viewToggleSourceTimeline := Alt+Q
+viewZoomSubZoomOut := Ctrl+-
+FusionWidget.fuHotkey_FuFrame_Tool_ViewOn{ index = 8 } := 8 | Num+8
+fileSaveProject := Ctrl+S
+editNudgeSwapEditReverse := Ctrl+Shift+,
+editTrackDestinationSelectionTargetA := Ctrl+Alt+1
+sessionPrinterLightsYelMinus := Num+.
+editMulticamTgtAudioAndVideo := Alt+Shift+[
+controlGotoOut := Shift+O
+markKeyframeMakeDynamic := Ctrl+[
+editUndo := Ctrl+Z | `
+sessionVersionNext := Ctrl+N
+FusionWidget.fuHotkey_GLView_Viewer_Buffer{ index = 0 } := ,
+FusionWidget.fuHotkey_GLPreview_Playback_Seek{frames = 1} := Right
+FusionWidget.fuHotkey_GLPreview_Playback_Seek_End := Ctrl+Right
+nodesAddOutside := Alt+O
+fileCreateTimelineBackup := Ctrl+Alt+S
+markMarkerSecondaryAdd := Ctrl+M
+sessionGrabLiveGradeFrame := Ctrl+Alt+R
+controlTimecode := = | Num+=
+FusionWidget.fuHotkey_FuFrame_Tool_ViewClear := `
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Activate{ index = 6 } := Alt+6
+fileExportProject := Ctrl+E
+editTrackDestinationSelectionTargetV := Alt+1
+fairlightToggleSuspendGroups := Ctrl+Num+*
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Store{ index = 3 } := Ctrl+Alt+3
+FusionWidget.fuHotkey_FuFrame_Comp_Undo := Ctrl+Z
+sessionVersionDefault := Ctrl+U
+markClip := X
+resolveQuit := Ctrl+Q
+editMulticamPrevPage := Alt+Shift+Left
+markVideoResetInOut := Alt+Shift+X
+viewShowViewerOverlay := Shift+`
+editNudgeTrimStepTrimMultiFrameRight := Shift+.
+editToggleVideoAudioSelection := Alt+U
+sessionGradeFromTwoClipsPrior := Shift+-
+sessionPrinterLightsRedPlus := Num+7
+nodesAddSerial := Alt+S
+editSlipAudioOneFrameReverse := Alt+,
+viewActiveWindowSelectionEditIndex := Ctrl+7
+viewReferenceWipeModeCycle := Alt+Shift+W
+editInsertOverwriteActionReplace := F11
+clipAudioDecreaseAudioLevel1dB := Ctrl+Alt+-
+controlKeyframeNext := ]
+editSelectSubNext := Ctrl+Right
+editToggleEditPointType := U
+editMulticamSwitchToAngle1 := Alt+1
+FusionWidget.fuHotkey_FuFrame_App_Help := F1
+FusionWidget.fuHotkey_FuFrame_Tool_ViewOn{ index = 7 } := Num+7 | 7
+editMulticamSwitchToAngle2 := Alt+2
+markMarkerModify := Shift+M
+editAddAudioTransition := Shift+T
+editMulticamSwitchToAngle3 := Alt+3
+editMulticamSwitchToAngle4 := Alt+4
+editMulticamSwitchToAngle5 := Alt+5
+editMulticamSwitchToAngle6 := Alt+6
+editMulticamSwitchToAngle7 := Alt+7
+editMulticamSwitchToAngle8 := Alt+8
+editMulticamSwitchToAngle9 := Alt+9
+FusionWidget.fuHotkey_GLPreview_Playback_Seek{frames = -1} := Left
+FusionWidget.fuHotkey_SplineControl_View_Zoom_Rectangle := Ctrl+R
+sessionMemoriesLoadA := 
+controlLastFrame := '
+sessionMemoriesLoadB := 
+sessionMemoriesLoadC := 
+editScrubAudio := Shift+S
+sessionPrinterLightsMagPlus := Num+2
+sessionMemoriesLoadD := 
+sessionMemoriesLoadE := 
+editAutoSelectToggleAudio1 := Ctrl+Alt+F1
+sessionMemoriesLoadF := 
+editAutoSelectToggleAudio2 := Ctrl+Alt+F2
+sessionMemoriesLoadG := 
+FusionWidget.fuHotkey_FuFrame_Time_Goto_RenderStart := Ctrl+[ | Ctrl+Left
+editAutoSelectToggleAudio3 := Ctrl+Alt+F3
+sessionMemoriesLoadH := 
+editAutoSelectToggleAudio4 := Ctrl+Alt+F4
+editAutoSelectToggleAudio5 := Ctrl+Alt+F5
+editAutoSelectToggleAudio6 := Ctrl+Alt+F6
+editAutoSelectToggleAudio7 := Ctrl+Alt+F7
+controlScannerPerfStepReverse := Ctrl+J
+editAutoSelectToggleAudio8 := Ctrl+Alt+F8
+FusionWidget.fuHotkey_FlowView_Flow_Go_To_Bookmark := Ctrl+Shift+D
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Activate{ index = 5 } := Alt+5
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Store{ index = 2 } := Ctrl+Alt+2
+controlJumpRight := Ctrl+Alt+Right
+controlPlayAroundToPlayAroundCurrentSelection := /
+editDeselectAll := Ctrl+Shift+A
+markKeyframeDelete := Alt+]
+editPasteInsert := Ctrl+Shift+V
+editAudioMoveTrackDestinationUp := Ctrl+Alt+Up
+viewActiveWindowSelectionSourceViewer := Ctrl+3
+FairlightTimeline.trimTrimToSelection := Ctrl+Shift+T
+fileEasyDCPImportServerCertificate := 
+viewHighlightHighlight := Shift+H
+trimSelectAudioEditPoint := Shift+E
+helpManual := 
+sessionLiveGrade := Ctrl+R
+editAutoSelectToggleAudioAll := Ctrl+Alt+F9
+FairlightTimeline.editDuplicateSelection := Ctrl+Shift+D
+editRangeSelection := R
+viewStillsStillPrev := Ctrl+Alt+B
+controlStepForward := Right
+controlPlaySlow := Shift+K
+editNudgeSwapEditForward := Ctrl+Shift+.
+FusionWidget.fuHotkey_FuFrame_Tool_ViewOn{ index = 6 } := Num+6 | 6
+sessionPrinterLightsMasterPlus := Num++
+editPasteAttributes := Alt+V
+controlMarkersNext := Shift+Down
+trimEditSelectionMode := 
+markFavoriteKeywordsClear := Alt+Shift+0
+markOut := O
+FusionWidget.fuHotkey_FuFrame_Comp_Choose_Action := Ctrl+Shift+Space
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Activate{ index = 4 } := Alt+4
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Store{ index = 1 } := Ctrl+Alt+1
+FusionWidget.fuHotkey_GLImageViewer_Viewer_Layer_Change{ relindex =  1 } := PgDown
+fileNewProject := 
+nodesNext := Alt+Shift+'
+FusionWidget.fuHotkey_GLView_Viewer_Scale_Abs{ scale=0 } := Ctrl+F
+editSlipAudioOneSubFrameReverse := Alt+Left
+sessionPrinterLightsRedQuarterMinus := Ctrl+Num+4
+nodesAddParallel := Alt+P
+nodesAddCPW := Alt+C
+sessionPrinterLightsMasterMinus := Num+Enter
+editSlipEyeOppositeEyeOneFrameReverse := Ctrl+Alt+,
+markAudioIn := Ctrl+Alt+I
+controlFastReverse := Shift+J
+sessionPrinterLightsMagQuarterMinus := Ctrl+Num+0
+fileNewFolder := Ctrl+Shift+N
+FusionWidget.fuHotkey_FuFrame_Time_Step_Back := Media Previous | Left | [
+controlStop := K
+sessionPreviewMemory := Alt+Shift+P
+viewColorPickerPixelBitDepthCycle := 
+editM2SplitClip := W
+editCopy := Ctrl+C
+editSelectClipsSelectAllBefore := Ctrl+Alt+Y
+FusionWidget.fuHotkey_GLView_Viewer_Tools_Disable := Ctrl+P
+controlLargeStepReverse := Shift+Left
+sessionPrinterLightsGreenPlus := Num+8
+FusionWidget.fuHotkey_GLViewer_Viewer_Channel{chan = -1, toggle = true} := C
+sessionOriginalMemory := Alt+Shift+O
+FusionWidget.fuHotkey_FuFrame_Tool_ViewOn{ index = 5 } := Num+5 | 5
+editSelectSubAbove := Ctrl+Up
+editInsertOverwriteActionOverwrite := F10
+FusionWidget.fuHotkey_GLView_Viewer_SubView_Enable := V
+FusionWidget.fuHotkey_TimelineView_View_Zoom_Rectangle := Ctrl+R
+editNudgeTrimStepNudgeReverse := ,
+fairlightToggleGroup7Status := Ctrl+Num+7
+editBackspace := Backspace
+timelineTrackSyncLockToggleA := Ctrl+Shift+F9
+FusionWidget.fuHotkey_TimelineView_View_Zoom_In := Num++ | =
+editSelectEditPoint := V
+FusionWidget.fuHotkey_FlowView_Flow_Add_Bookmark := Ctrl+D
+viewActiveWindowSelectionMediaPoolClips := Ctrl+2
+markMoveSelectedKeyframesDown := 
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Activate{ index = 3 } := Alt+3
+sessionPrinterLightsCyanPlus := Num+1
+FusionWidget.fuHotkey_FuFrame_Frame_Activate_Next := Ctrl+Tab
+controlPlayAroundToPlayToOut := Ctrl+Alt+/
+timelineTrackSyncLockToggleV := Ctrl+F9
+sessionPrinterLightsMasterQuarterPlus := Ctrl+Num++
+editM2JoinClip := Alt+\
+FusionWidget.fuHotkey_FuFrame_Fusion_View_Show{ view = 'Keyframes' } := F7
+workspacePrimaryWorkspaceDeliver := Shift+8
+FusionWidget.fuHotkey_FuFrame_Playback_Mode{ play = false} := K
+FusionWidget.fuHotkey_SplineControl_View_Zoom_Out := Num+- | - | Ctrl+-
+fairlightToggleGroup5Status := Ctrl+Num+5
+FusionWidget.fuHotkey_GL3DViewer_Viewer_3D_FitSelected := F
+FusionWidget.fuHotkey_GLViewer_Viewer_Guides_Show := Ctrl+G
+markMarkerAdd := M
+controlPlayAgain := Alt+L
+editNudgeTrimStepTrimStart := Shift+[
+controlLoop := Ctrl+/
+viewTogglePrimariesLogMode := Alt+Z
+viewTimelineWipeOneFrameForward := Ctrl+Alt+Right
+FusionWidget.fuHotkey_FuFrame_Tool_ViewOn{ index = 4 } := Num+4 | 4
+FairlightTimeline.editAddTransition := 
+timelineTrackSyncLockToggleV1 := Ctrl+F1
+timelineTrackSyncLockToggleV2 := Ctrl+F2
+viewActiveWindowSelectionTimeline := Ctrl+4
+timelineTrackSyncLockToggleV3 := Ctrl+F3
+timelineTrackSyncLockToggleV4 := Ctrl+F4
+editEnableDisableToggleVideoTrack1 := Ctrl+Shift+1
+timelineTrackSyncLockToggleV5 := Ctrl+F5
+editEnableDisableToggleVideoTrack2 := Ctrl+Shift+2
+timelineTrackSyncLockToggleV6 := Ctrl+F6
+sessionAutoColor := Alt+Shift+C
+editEnableDisableToggleVideoTrack3 := Ctrl+Shift+3
+timelineTrackSyncLockToggleV7 := Ctrl+F7
+editEnableDisableToggleVideoTrack4 := Ctrl+Shift+4
+timelineTrackSyncLockToggleV8 := Ctrl+F8
+editEnableDisableToggleVideoTrack5 := Ctrl+Shift+5
+editEnableDisableToggleVideoTrack6 := Ctrl+Shift+6
+FusionWidget.fuHotkey_FlowView_Flow_Go_To_Bookmark { index = 9 } := Ctrl+Shift+9 | Ctrl+Shift+Num+9
+editEnableDisableToggleVideoTrack7 := Ctrl+Shift+7
+editEnableDisableToggleVideoTrack8 := Ctrl+Shift+8
+trimRippleStartToPlayhead := Q
+nodesAddPPW := Alt+G
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Activate{ index = 2 } := Alt+2
+sessionVersionAdd := Ctrl+Y
+FusionWidget.fuHotkey_FuFrame_Fusion_View_Show{ view = 'Nodes' } := F5
+editSlipAudioOneSubFrameForward := Alt+Right
+editSlipEyeOppositeEyeOneFrameForward := Ctrl+Alt+.
+FusionWidget.fuHotkey_GLImageViewer_Viewer_Layer{ layer = ':Default' } := Home
+editSelectItemAtPlayhead := Shift+V
+editAutoSelectToggleVideo1 := Alt+F1
+editSelectClipsSelectAllAfter := Alt+Y
+editAutoSelectToggleVideo2 := Alt+F2
+trimFadeInToPlayhead := Alt+Shift+D
+editAutoSelectToggleVideo3 := Alt+F3
+editAutoSelectToggleVideo4 := Alt+F4
+editAutoSelectToggleVideo5 := Alt+F5
+editAutoSelectToggleVideo6 := Alt+F6
+editAutoSelectToggleVideo7 := Alt+F7
+editAutoSelectToggleVideo8 := Alt+F8
+FairlightTimeline.trimMoveEditSelectionToNextTrack := Ctrl+;
+fairlightToggleGroup2Status := Ctrl+Num+2
+FusionWidget.fuHotkey_GLViewer_Viewer_Channel{chan = 1, toggle = true} := G
+sessionBaseMemoryAll := Ctrl+Shift+Home
+controlStepReverse := Left
+sessionTrackStop := Ctrl+Alt+T
+resolvePreferences := Ctrl+,
+FusionWidget.fuHotkey_TimelineView_View_Zoom_Out := Num+- | -
+editMatchFrame := F
+controlLargeStepForward := Shift+Right
+sessionPrinterLightsEnable := Ctrl+Alt+`
+sessionTrackForward := Ctrl+T
+editDynamicTrimStop := Ctrl+K
+FusionWidget.fuHotkey_FuFrame_Tool_ViewOn{ index = 3 } := Num+3 | 3
+editLinkedSelection := Ctrl+Shift+L
+editSwitchToTimelineAfterEdit := Alt+Shift+Q
+editNudgeTrimStepNudgeForward := .
+sessionPrinterLightsBluePlus := Num+9
+sessionVersionPrev := Ctrl+B
+editTrackDestinationSelectionTargetA2 := Ctrl+Alt+2
+editTrackDestinationSelectionTargetA3 := Ctrl+Alt+3
+editSnapping := N
+editTrackDestinationSelectionTargetA4 := Ctrl+Alt+4
+editTrackDestinationSelectionTargetA5 := Ctrl+Alt+5
+FusionWidget.fuHotkey_SplineEditorView_View_Zoom_Rectangle := Ctrl+R
+editTrackDestinationSelectionTargetA6 := Ctrl+Alt+6
+editTrackDestinationSelectionTargetA7 := Ctrl+Alt+7
+editTrackDestinationSelectionTargetA8 := Ctrl+Alt+8
+FusionWidget.fuHotkey_FlowView_Flow_Go_To_Bookmark { index = 8 } := Ctrl+Shift+8 | Ctrl+Shift+Num+8
+editSelectClipsSelectTrackAfter := Y
+controlScannerFramingMoveForward := Ctrl+Right
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Activate{ index = 1 } := Alt+1
+FusionWidget.fuHotkey_GLView_Viewer_QuadView := Shift+Q
+sessionPrinterLightsMagQuarterPlus := Ctrl+Num+2
+editInsertOverwriteActionPlaceOnTop := F12
+editToggleDynamicTrimMode := 
+FusionWidget.fuHotkey_FuFrame_Playback_Mode{ play = true, reverse = true} := J
+viewZoomViewerToFit := Z
+sessionPrinterLightsBlueQuarterMinus := Ctrl+Num+6
+editMulticamNextPage := Alt+Shift+Right
+FusionWidget.fuHotkey_TimelineView_Time_Goto_Key_Next := Alt+]
+FairlightTimeline.trimExtendEditSelectionToPreviousEdit := Ctrl+Shift+K
+FusionWidget.fuHotkey_GLPreview_Playback_Seek{frames = -10} := Shift+Left
+controlGapNext := Ctrl+Alt+'
+viewWindowOutlineCycle := Alt+H
+FusionWidget.fuHotkey_FuFrame_Time_Step_Forward := ] | Media Next | Right
+nodesExtractCurrent := E
+editMulticamTgtVideo := Alt+Shift+]
+FusionWidget.fuHotkey_SplineEditorView_View_Zoom_In := Num++ | =
+FairlightTimeline.controlLastFrame := 
+controlKeyframePrev := [
+editTrackLockToggleA1 := Alt+Shift+F1
+editTrackLockToggleA2 := Alt+Shift+F2
+editTrackLockToggleA3 := Alt+Shift+F3
+FusionWidget.fuHotkey_FuFrame_Tool_ViewOn{ index = 2 } := 2 | Num+2
+editTrackLockToggleA4 := Alt+Shift+F4
+editTrackLockToggleA5 := Alt+Shift+F5
+editTrackLockToggleA6 := Alt+Shift+F6
+editTrackLockToggleA7 := Alt+Shift+F7
+fairlightDebugSettings := 
+editTrackLockToggleA8 := Alt+Shift+F8
+workspacePrimaryWorkspaceFirstCut := Shift+3
+editCut := Ctrl+X
+viewStillsStillPlay := Ctrl+Alt+F
+sessionMemoriesSaveA := Alt+1
+nodesAddBefore := Shift+S
+sessionPrinterLightsCyanQuarterMinus := Ctrl+Num+-
+sessionMemoriesSaveB := Alt+2
+sessionMemoriesSaveC := Alt+3
+sessionMemoriesSaveD := Alt+4
+sessionMemoriesSaveE := Alt+5
+FusionWidget.fuHotkey_FlowView_Flow_Go_To_Bookmark { index = 7 } := Ctrl+Shift+7 | Ctrl+Shift+Num+7
+sessionMemoriesSaveF := Alt+6
+sessionMemoriesSaveG := Alt+7
+sessionMemoriesSaveH := Alt+8
+editAudioMoveTrackDestinationDown := Ctrl+Alt+Down
+FusionWidget.fuHotkey_FuFrame_Playback_Mode{ play = false } := Media Stop
+editInsertOverwriteActionRippleOverwrite := Shift+F10
+editMulticamCutToAngle1 := 1
+editMulticamCutToAngle2 := 2
+editMulticamCutToAngle3 := 3
+editNudgeTrimStepTrimMultiFrameLeft := Shift+,
+FusionWidget.fuHotkey_FuFrame_Time_Goto_GlobalEnd := Shift+Right | Shift+]
+editMulticamCutToAngle4 := 4
+editMulticamCutToAngle5 := 5
+editMulticamCutToAngle6 := 6
+editMulticamCutToAngle7 := 7
+editMulticamCutToAngle8 := 8
+sessionPrinterLightsGreenMinus := Num+5
+clipAudioIncreaseAudioLevel3dB := Alt+Shift+=
+editMulticamCutToAngle9 := 9
+FusionWidget.fuHotkey_FuFrame_Fusion_View_Show{ view = 'Spline' } := F8
+viewReferenceWipeStyleCycle := Shift+W
+editTrackLockToggleA := Alt+Shift+F9
+sessionPrinterLightsBlueQuarterPlus := Ctrl+Num+9
+viewActiveWindowSelectionTimelineViewer := Ctrl+5
+clipFreezeFrame := Shift+R
+FusionWidget.fuHotkey_GLViewer_Viewer_Channel{chan = 12, toggle = true} := Z
+fileProjectSettings := Shift+9
+FairlightTimeline.trimMoveEditSelectionToNextEdit := Ctrl+' | Tab
+resolveAbout := 
+FusionWidget.fuHotkey_SplineControl_View_Zoom_In := Num++ | = | Ctrl+=
+markConvertDurationMarkerToInOut := 
+editMulticamTgtAudio := Alt+Shift+\
+fairlightDumpDebugLogs := 
+trimSelectAllItemsAtPlayhead := Alt+Shift+V
+viewTimelineWipeOneFrameReverse := Ctrl+Alt+Left
+trimRippleEndToPlayhead := E
+viewActiveWindowSelectionInspector := Ctrl+9
+FusionWidget.fuHotkey_GLView_Viewer_Lock := Ctrl+L
+controlGotoIn := Shift+I
+FusionWidget.fuHotkey_FuFrame_Tool_ViewOn{ index = 1 } := Num+1 | 1
+sessionPrinterLightsRedMinus := Num+4
+markFlagClearAll := 
+controlMarkersPrev := Shift+Up
+FusionWidget.fuHotkey_FlowView_Flow_Go_To_Bookmark { index = 6 } := Ctrl+Shift+6 | Ctrl+Shift+Num+6
+sessionPrinterLightsCyanQuarterPlus := Ctrl+Num+1
+MediaPool.Context_setPosterFrame := Ctrl+P
+fileImportProject := 
+markVideoIn := Alt+Shift+I
+controlTimecodeDecrement := - | Num+-
+editVideoMoveTrackDestinationDown := Ctrl+Shift+Down
+FusionWidget.fuHotkey_SplineControl_View_Zoom_Fit := Ctrl+F
+editNudgeTrimStepExtendEdit := 
+editInsertOverwriteActionAppendAtEnd := Shift+F12
+markResetOut := Alt+O
+workspaceViewerModeCinemaViewer := Ctrl+F | P
+markFavoriteKeywords1 := Alt+Shift+1
+markFavoriteKeywords2 := Alt+Shift+2
+markFavoriteKeywords3 := Alt+Shift+3
+workspaceViewerModeFullViewer := Shift+F
+workspacePrimaryWorkspaceFusion := Shift+5
+markFavoriteKeywords4 := Alt+Shift+4
+markFavoriteKeywords5 := Alt+Shift+5
+markFavoriteKeywords6 := Alt+Shift+6
+markFavoriteKeywords7 := Alt+Shift+7
+sessionPrinterLightsGreenQuarterMinus := Ctrl+Num+5
+markFavoriteKeywords8 := Alt+Shift+8
+markFavoriteKeywords9 := Alt+Shift+9
+fairlightToggleGroup8Status := Ctrl+Num+8
+editAddVideoTransition := Alt+T
+nodesAddLayer := Alt+L
+sessionTrackReverse := Alt+T
+viewBypassColorGrades := Shift+D
+FusionWidget.fuHotkey_FuFrame_Playback_Mode := Space | Toggle Media Play/Pause
+viewReferenceWipeToggle := Ctrl+W
+controlPlayAroundToPlayAroundIn := 
+markResetIn := Alt+I
+editDelete := Shift+Backspace | Del
+editAddTransition := Ctrl+T
+nodesAppend := Alt+K
+controlScannerFramingMoveReverse := Ctrl+Left
+fileImportXml := Ctrl+Shift+I
+FusionWidget.fuHotkey_SplineEditorView_View_Zoom_Out := Num+- | -
+markMoveSelectedKeyframesLeft := 
+FusionWidget.fuHotkey_FuFrame_View_Show{ id = 'ModifierView' } := F11
+nodesAddLPW := Alt+Q
+workspaceShowFullScreen := 
+editInsertOverwriteActionFitToFill := Shift+F11
+controlPlayAroundToPlayAroundOut := 
+fileNewTimeline := Ctrl+N
+workspacePrimaryWorkspaceMedia := Shift+2
+FusionWidget.fuHotkey_FuFrame_Frame_Activate_Prev := Ctrl+Shift+Tab
+markAudioResetInOut := Ctrl+Alt+X
+clipAudioIncreaseAudioLevel1dB := Ctrl+Alt+=
+FusionWidget.fuHotkey_TimelineView_View_Zoom_Fit := Ctrl+F
+controlClipNext := Down
+editMoveClipsUp := Alt+Up
+FairlightTimeline.trimExtendEditSelectionToNextTrack := Ctrl+Shift+;
+editLink := Ctrl+Alt+L
+sessionPrinterLightsYelQuarterPlus := Ctrl+Num+3
+controlPlayToggle := Space
+FairlightTimeline.trimExtendEditSelectionToPreviousTrack := Ctrl+Shift+P
+editSelectAll := Ctrl+A
+editEnableDisableToggleVideoTrackAll := Ctrl+Shift+9
+sessionPrinterLightsYelPlus := Num+3
+FusionWidget.fuHotkey_SplineEditorView_Time_Goto_Key_Next := Alt+]
+sessionPrinterLightsGreenQuarterPlus := Ctrl+Num+8
+nodesPrevious := Alt+Shift+;
+FusionWidget.fuHotkey_Fusion_Console_Show{} := Shift+0
+editNudgeTrimStepTrimEnd := Shift+]
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Store{ index = 9 } := Ctrl+Alt+9
+markDeleteFlagCurrentSelected := 
+FusionWidget.fuHotkey_Fusion_Expose_Tool_Name_Mode := Ctrl+Shift+E
+fairlightToggleGroup3Status := Ctrl+Num+3
+editMoveClipsDown := Alt+Down
+markMoveSelectedKeyframesRight := 
+FusionWidget.fuHotkey_FuFrame_Time_Step_PrevKey := Alt+[ | Alt+Left
+FusionWidget.fuHotkey_FuFrame_Time_Goto_GlobalStart := Shift+Left | Shift+[
+editPaste := Ctrl+V
+timelineTrackSyncLockToggleA1 := Ctrl+Shift+F1
+workspacePrimaryWorkspaceColor := Shift+6
+timelineTrackSyncLockToggleA2 := Ctrl+Shift+F2
+fileExportXml := Ctrl+Shift+O
+timelineTrackSyncLockToggleA3 := Ctrl+Shift+F3
+timelineTrackSyncLockToggleA4 := Ctrl+Shift+F4
+timelineTrackSyncLockToggleA5 := Ctrl+Shift+F5
+timelineTrackDestinationSelectionTargetAudioVideoAll := Alt+0
+timelineTrackSyncLockToggleA6 := Ctrl+Shift+F6
+MediaPool.Context_clearPosterFrame := Alt+P
+FairlightTimeline.trimMoveEditSelectionToPreviousTrack := Ctrl+P
+timelineTrackSyncLockToggleA7 := Ctrl+Shift+F7
+timelineTrackSyncLockToggleA8 := Ctrl+Shift+F8
+FusionWidget.fuHotkey_FuFrame_Playback_Mode{ play = true, reverse = false} := L
+editSelectSubBelow := Ctrl+Down
+controlPlayForward := L
+fairlightStatusMonitor := 
+markSelected := Shift+A
+sessionGradeFromOneClipPrior := Shift+=
+FusionWidget.fuHotkey_GL3DViewer_Viewer_3D_FitAll := Shift+F
+viewTimelineModeRecord := 
+workspaceViewerModeEnhancedViewer := Alt+F
+controlPlayAroundToPlayToIn := 
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Activate{ index = 10 } := Alt+0
+fairlightToggleGroup1Status := Ctrl+Num+1
+clipChangeClipDuration := Ctrl+D
+fileEasyDCPExportSignerCertificate := 
+viewViewerSourceModeToggle := Shift+Q
+nodesToggleCurrent := Ctrl+D
+FusionWidget.fuHotkey_GLViewer_Viewer_Controls_Show := Ctrl+K
+viewHighlightHighlightBW := Alt+Shift+H
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Store{ index = 8 } := Ctrl+Alt+8
+editTrackDestinationSelectionTargetVideoAll := Alt+9
+FusionWidget.fuHotkey_FuFrame_View_Show{ id = 'ControlView' } := F9
+FusionWidget.fuHotkey_GLViewer_Viewer_Channel{chan = 3, toggle = true} := A
+editBlade := B
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Store{ index = 10 } := Ctrl+Alt+0
+FusionWidget.fuHotkey_GLView_Viewer_Unview_All := `
+FusionWidget.fuHotkey_FuFrame_ACTION_SHOW_CONSOLE := F6
+markKeyframeDeleteAll := 
+workspacePrimaryWorkspaceEdit := Shift+4
+clipResetRetime := Ctrl+Alt+R
+markCreateSubClip := Alt+B
+controlPlayAroundToPlayAroundCurrentClip := Shift+/
+fairlightToggleGroupAllStatus := Ctrl+Num+0
+markMoveSelectedKeyframesUp := 
+FairlightTimeline.trimExtendEditSelectionToNextEdit := Shift+Tab | Ctrl+Shift+'
+editMediaStereoModeToBoth := Alt+Shift+/
+FairlightTimeline.trimMoveEditSelectionToPreviousEdit := Ctrl+L
+FusionWidget.fuHotkey_FuFrame_Comp_Choose_Tool := Ctrl+Space | Shift+Space
+FusionWidget.fuHotkey_TimelineView_Time_Goto_Key_Prev := Alt+[
+FusionWidget.fuHotkey_GLView_Viewer_Scale_Rel{ scale=1·4142135623730950488016887242097 } := Num++ | =
+controlGapPrev := Ctrl+Alt+;
+viewChannelsRGB := Ctrl+Shift+0
+editBladeRazor := Ctrl+B
+FusionWidget.fuHotkey_GLView_Viewer_Scale_Rel{ scale=0·70710678118654752440084436210485 } := - | Num+-
+FusionWidget.fuHotkey_FloatLUTMacroFrame_Comp_Redo := Ctrl+Y | Ctrl+Shift+Z
+FusionWidget.fuHotkey_GLView_Viewer_Reset{ scale = 2·0 } := Ctrl+2
+markResetInOut := Alt+X
+sessionLiveGradePause := Ctrl+Shift+R
+sessionPrinterLightsMagMinus := Num+0
+FusionWidget.fuHotkey_GLPreview_Playback_Seek_Start := Ctrl+Left
+FusionWidget.fuHotkey_FuFrame_Time_Goto_RenderEnd := Ctrl+] | Ctrl+Right
+editClipEnabled := D
+viewZoomSubZoomIn := Ctrl+= | Ctrl++
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Store{ index = 7 } := Ctrl+Alt+7
+editMulticamPrevAngle := Ctrl+Shift+Left
+markVideoOut := Alt+Shift+O
+editSelectSubPrevious := Ctrl+Left
+viewZoomActualSize := Alt+Shift+Z
+viewActiveWindowSelectionEffects := Ctrl+6
+FusionWidget.fuHotkey_FlowView_Flow_Go_To_Bookmark { index = 2 } := Ctrl+Shift+2 | Ctrl+Shift+Num+2
+editPointer := A
+FusionWidget.fuHotkey_GLPreview_Playback_Seek{frames = 10} := Shift+Right
+markConvertInOutToDurationMarker := 
+fileImportMedia := Ctrl+I
+sessionBaseMemory := Shift+Home
+viewStillsStillNext := Ctrl+Alt+N
+fileSaveProjectAs := Ctrl+Shift+S
+viewActiveWindowSelectionMediaPoolFolders := Ctrl+1
+resolveCustomizedActions := Ctrl+Alt+K
+FusionWidget.fuHotkey_GLViewer_Viewer_Channel{chan = 0, toggle = true} := R
+FusionWidget.fuHotkey_GLView_Viewer_SubView_Swap := Shift+V
+markIn := I
+FusionWidget.fuHotkey_GLImageViewer_Viewer_Layer_Change{ relindex = -1 } := PgUp
+nodesAddSplitterCombiner := Alt+Y
+FusionWidget.fuHotkey_SplineEditorView_View_Zoom_Fit := Ctrl+F
+timelineSelectionFollowsTimeline := 
+workspaceVideoScopesToggle := Ctrl+Shift+W
+markMarkerClear := Alt+M
+FusionWidget.fuHotkey_FloatLUTMacroFrame_Comp_Undo := Ctrl+Z
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Activate{ index = 9 } := Alt+9
+FusionWidget.fuHotkey_FuFrame_Tool_Settings_Store{ index = 6 } := Ctrl+Alt+6
+viewTimelineModeCycle := Ctrl+PgDown
+sessionPrinterLightsYelQuarterMinus := Ctrl+Num+.
+viewSplitScreenModeOnOffToggle := Ctrl+Alt+W
+FusionWidget.fuHotkey_FlowView_Flow_Go_To_Bookmark { index = 1 } := Ctrl+Shift+1 | Ctrl+Shift+Num+1
+sessionTrackOneFrameReverse := Alt+Left
+sessionBaseMemoryReset := Ctrl+Home
+fileImportBatchListFromEDL := 
+fairlightToggleGroup9Status := Ctrl+Num+9
+FusionWidget.fuHotkey_GLViewer_Viewer_Channel{chan = 2, toggle = true} := B
+controlGoToMousePointer := C
+FairlightTimeline.viewTrackWaveformResetZoomSelectedTracks := Alt+Shift+R
+editTrackDestinationSelectionTargetAudioAll := Ctrl+Alt+9
+controlFirstFrame := ;
+markKeyframeMakeStatic := Ctrl+]
+clipFindClipInMediaPool := Alt+F
+editSlipAudioOneFrameForward := Alt+.
+controlPlayReverse := J
+FusionWidget.fuHotkey_GLView_Viewer_Reset := Ctrl+1
+viewViewerToggle := 
+FusionWidget.fuHotkey_FuFrame_Time_Step_NextKey := Alt+] | Alt+Right
+controlPlayAroundToPlayInToOut := Alt+/
+nodesToggleAll := Alt+D
+viewHighlightHighlightDiff := Ctrl+Shift+H
+workspacePrimaryWorkspaceAudio := Shift+7
+editSearchInEffects := Shift+Space
+FairlightTimeline.trimCrossfadeSelection := Alt+Shift+F
+FusionWidget.fuHotkey_GLView_Viewer_Buffer{ index = 2 } := /
+controlRenderCacheCycle := Alt+R
+controlTimecodeIncrement := + | Num++
+editMulticamNextAngle := Ctrl+Shift+Right

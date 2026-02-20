@@ -1,6 +1,17 @@
-# OBS Screen Recording Config for MacBook Pro
+# Screen Recording Settings
 
-## What's Included
+Settings for OBS Studio and DaVinci Resolve on MacBook Pro.
+
+## Files
+
+| File | Description |
+|------|-------------|
+| `My-Profile/` | OBS profile (resolution, codec, bitrate) |
+| `My-Scenes.json` | OBS scene collection (screen, screen + camera) |
+| `Mask.png` | Rounded corners mask for webcam overlay |
+| `DaVinci Resolve My Keys.txt` | Custom keyboard shortcuts for DaVinci Resolve |
+
+## OBS Studio
 
 ### Profile: My-Profile
 - Base (canvas) resolution: 1920x1080
@@ -61,4 +72,19 @@ If the camera mask is not applied:
 - 1080p/30fps is a standard editing format
 - MKV → MP4 auto-remux happens automatically after you stop recording
 
+## DaVinci Resolve Keyboard Shortcuts
 
+### Import
+
+1. Open DaVinci Resolve
+2. Go to `DaVinci Resolve` → `Keyboard Customization...`
+3. Click the `⋯` → `Import Preset...`
+4. Select `DaVinci Resolve My Keys.txt`
+
+### Custom key bindings
+
+| Key | Action |
+|-----|--------|
+| `Q` | Ripple Start to Playhead |
+| `W` | Split Clip |
+| `E` | Ripple End to Playhead |
